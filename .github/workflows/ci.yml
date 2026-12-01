@@ -69,7 +69,7 @@ jobs:
           cargo codspeed build --profile bench -m simulation
 
       - name: Run benchmarks - Instrumentation
-        uses: CodSpeedHQ/action@af75f77f17a054769abefaa42fe8dc2975469b5f # v5
+        uses: CodSpeedHQ/action@ca909ca8b60401c041f627a1d9117aa90dce9524 # v5
         env:
           CODSPEED_PROCESS_ISOLATION: "false"
         with:
@@ -106,7 +106,7 @@ jobs:
           cargo codspeed build --profile bench -m walltime --bench ${{ matrix.bench }}
 
       - name: Run benchmarks - Walltime
-        uses: CodSpeedHQ/action@af75f77f17a054769abefaa42fe8dc2975469b5f # v5
+        uses: CodSpeedHQ/action@ca909ca8b60401c041f627a1d9117aa90dce9524 # v5
         env:
           CODSPEED_PROCESS_ISOLATION: "false"
         with:
